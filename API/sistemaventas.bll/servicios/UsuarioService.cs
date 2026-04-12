@@ -22,7 +22,7 @@ public class UsuarioService : IUsuarioservice
         try
         {
             var queryUsuario = await _usuarioRepositorio.Consultar();
-            var listUsuario = queryUsuario.Include(rol => rol.IdrolNavigation).ToListAsync();
+            var listUsuario = queryUsuario.Include(rol => rol.IdrolNavigation).ToList();
             return _mapper.Map<List<UsuarioDTO>>(listUsuario);
         }
         catch
