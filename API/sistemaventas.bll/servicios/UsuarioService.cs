@@ -22,7 +22,7 @@ public class UsuarioService : IUsuarioservice
         try
         {
             var queryUsuario = await _usuarioRepositorio.Consultar();
-            var listUsuario = queryUsuario.Select(rol => rol.IdrolNavigation).First();
+            var listUsuario = queryUsuario.Include(rol => rol.IdrolNavigation).ToListAsync();
             return _mapper.Map<List<UsuarioDTO>>(listUsuario);
         }
         catch
@@ -59,7 +59,7 @@ public class UsuarioService : IUsuarioservice
 
             if (usuarioCreado.Idusuario == 0)
             {
-                throw new TaskCanceledException("bad request");
+                throw new TaskCanceledException("No se pudo crear");
             }
             var query = await _usuarioRepositorio.Consultar(u => u.Idusuario == usuarioCreado.Idusuario);
             usuarioCreado = query.Include(rol => rol.IdrolNavigation).First();
