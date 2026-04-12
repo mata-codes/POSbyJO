@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lOdyrkTRypI=",
+  "success": true,
+  "projectFilePath": "/home/Duser/projects/POSbyJO/infraestructure/infraestructure.csproj",
+  "expectedPackageFiles": [
+    "/home/Duser/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.3/microsoft.aspnetcore.app.ref.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,9 @@
+@host = http://localhost:5288
+
+GET {{host}}/weatherforecast/
+Accept: application/json
+
+GET {{host}}/categoria
+Accept: application/json
+
+###

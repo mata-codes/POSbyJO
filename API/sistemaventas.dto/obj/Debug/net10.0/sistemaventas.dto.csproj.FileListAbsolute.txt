@@ -1,0 +1,11 @@
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/bin/Debug/net10.0/sistemaventas.dto.deps.json
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/bin/Debug/net10.0/sistemaventas.dto.dll
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/bin/Debug/net10.0/sistemaventas.dto.pdb
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/obj/Debug/net10.0/sistemaventas.dto.GeneratedMSBuildEditorConfig.editorconfig
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/obj/Debug/net10.0/sistemaventas.dto.AssemblyInfoInputs.cache
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/obj/Debug/net10.0/sistemaventas.dto.AssemblyInfo.cs
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/obj/Debug/net10.0/sistemaventas.dto.csproj.CoreCompileInputs.cache
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/obj/Debug/net10.0/sistemaventas.dto.dll
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/obj/Debug/net10.0/refint/sistemaventas.dto.dll
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/obj/Debug/net10.0/sistemaventas.dto.pdb
+/home/Duser/projects/POSbyJO/API/sistemaventas.dto/obj/Debug/net10.0/ref/sistemaventas.dto.dll

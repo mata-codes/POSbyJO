@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/sistemaventas.api/">
+    <Project Path="sistemaventas.api/sistemaventaapi.csproj" />
+  </Folder>
+  <Project Path="sistemaventas.bll/sistemaventas.bll.csproj" />
+  <Project Path="sistemaventas.dal/sistemaventas.dal.csproj" />
+  <Project Path="sistemaventas.dto/sistemaventas.dto.csproj" />
+  <Project Path="sistemaventas.ioc/sistemaventas.ioc.csproj" />
+  <Project Path="sistemaventas.model/sistemaventas.model.csproj" />
+  <Project Path="sistemaventas.utility/sistemaventas.utility.csproj" />
+</Solution>
