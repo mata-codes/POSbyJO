@@ -105,4 +105,3 @@ Una vez ejecutada la aplicación, puedes probar los endpoints utilizando
 * La estructura del proyecto sigue principios de separación de responsabilidades.
 * El proyecto está pensado como base de aprendizaje o prototipo inicial.
 
-**[Tu Nombre]**
